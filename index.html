@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <p id="infoOperador"></p>
+
+  <form id="formCliente">
+
+    <h1>Cadastro de Clientes</h1>
+
+    <form id="formCliente">
+      <input type="text" id="nome" placeholder="Nome do Cliente" />
+
+      <input type="email" id="email" placeholder="E-mail" />
+
+      <select id="plano">
+        <option value="">Selecione o Plano</option>
+        <option value="bronze">Bronze</option>
+        <option value="silver">Silver</option>
+        <option value="gold">Gold</option>
+      </select>
+
+      <input type="text" id="cep" placeholder="Digite o CEP (apenas números)" />
+
+      <input type="text" id="logradouro" placeholder="Rua / Avenida" readonly />
+      <input type="text" id="complemento-numero" placeholder="Complemento / Número"/>
+      <input type="text" id="bairro" placeholder="Bairro" readonly />
+      <input type="text" id="cidade" placeholder="Cidade" readonly />
+      <input type="text" id="uf" placeholder="Estado (UF)" readonly />
+
+      <button type="submit">Cadastrar</button>
+
+      <input type="text" id="busca" placeholder="Buscar cliente..." />
+    </form>
+
+    <div id="clientes"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
